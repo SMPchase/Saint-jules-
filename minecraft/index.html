@@ -3,147 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#142c26">
-  <meta name="description" content="Two ways to play Saint Jules Minecraft. A fresh vanilla world and the same expansive modded pack: build cities, make factories, explore space, and play together.">
-  <meta property="og:title" content="Saint Jules Minecraft — Two worlds. Your kind of adventure.">
-  <meta property="og:description" content="A new vanilla world. Your familiar modded universe. Find your server, get set up, and make something worth coming back to.">
+  <meta name="theme-color" content="#d84c7f">
+  <meta name="description" content="Play Minecraft with Saint Jules. Download the modded pack or join vanilla. Server addresses and simple setup help, all in one place.">
+  <meta property="og:title" content="Saint Jules Minecraft — Play with me">
+  <meta property="og:description" content="Modded or vanilla. Pick your server and come play.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.saintjules.org/minecraft/">
   <meta property="og:image" content="https://www.saintjules.org/minecraft/assets/angel-gold.jpg">
   <link rel="canonical" href="https://www.saintjules.org/minecraft/">
   <link rel="icon" href="assets/angel-silver.jpg">
-  <link rel="stylesheet" href="assets/site.css">
-  <title>Saint Jules Minecraft — Two worlds, one community</title>
+  <link rel="stylesheet" href="assets/site.css?v=20261130">
+  <title>Saint Jules Minecraft — Play with me</title>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="https://www.saintjules.org/" aria-label="Saint Jules home">
-        <img src="assets/angel-silver.jpg" alt="" width="40" height="40">
-        <span>SAINT JULES<small>MINECRAFT</small></span>
-      </a>
-      <div class="nav-links"><a href="#worlds">The servers</a><a href="#install">Get started</a><a href="#help">Need a hand?</a></div>
-      <a class="button button-small button-dark" href="#worlds">Let's play <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
-  <main id="main">
-    <section class="hero">
-      <div class="hero-grid shell">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="tiny-square" aria-hidden="true"></span> SAINT JULES MINECRAFT · 2.0</p>
-          <h1>Good company.<br> <em>Big worlds.</em></h1>
-          <p class="hero-lede">Start with a little cabin. End up with a whole city.<br class="desktop-break"> Two ways to play, and plenty of room to make it yours.</p>
-          <div class="actions"><a class="button button-lime" href="#worlds">Find your world <span aria-hidden="true">↓</span></a><a class="hero-text-link" href="#modded">Already play modded? <span aria-hidden="true">↗</span></a></div>
-          <div class="hero-note"><span class="line" aria-hidden="true"></span> Your modded world stays. A new adventure joins it.</div>
-        </div>
-        <figure class="hero-art">
-          <img src="assets/two-worlds.svg" alt="Illustration of two floating block worlds: a woodland cabin and an imaginative factory." width="680" height="560" fetchpriority="high">
-          <figcaption><span>01 / VANILLA</span><span>02 / MODDED</span></figcaption>
-        </figure>
-      </div>
-      <div class="hero-bottom shell"><span>JAVA EDITION</span><span>MAC · WINDOWS · LINUX</span><span>BUILT TO PLAY TOGETHER</span></div>
-    </section>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="https://www.saintjules.org/" aria-label="Saint Jules home">SAINT JULES</a>
+      <nav aria-label="Main navigation"><a href="https://www.saintjules.org/">Music</a><a href="#help">Help</a></nav>
+    </header>
+    <main id="main">
+      <section class="intro" aria-labelledby="title">
+        <p class="eyebrow">MINECRAFT · JAVA EDITION</p>
+        <h1 id="title">Play with me<span>.</span></h1>
+        <p>Pick a server. Make yourself at home.</p>
+      </section>
 
-    <section class="section shell" id="worlds">
-      <div class="section-heading"><div><p class="eyebrow">CHOOSE YOUR ADVENTURE</p><h2>Same community.<br>Different possibilities.</h2></div><p>Keep it classic, or go gloriously overboard.<br>These are separate servers, with separate worlds.</p></div>
-      <div class="worlds">
-        <article class="world-card vanilla-card">
-          <div class="card-top"><span class="world-number">01</span><div class="status" data-server-status="vanilla" data-state="checking"><span class="dot" aria-hidden="true"></span><span data-server-status-label>Checking server</span></div></div>
-          <div class="world-icon" aria-hidden="true">✳</div>
-          <p class="eyebrow">THE FRESH START</p><h3>Vanilla.</h3>
-          <p class="world-description">Just Minecraft. New terrain, first-night shelters, shared builds, and whatever happens along the way.</p>
-          <ul class="world-tags" aria-label="Vanilla requirements"><li>Minecraft <span data-vanilla-version>26.3</span></li><li>No modpack</li><li>New world</li></ul>
-          <a class="button button-dark" href="#vanilla">Explore vanilla <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="world-card modded-card">
-          <div class="card-top"><span class="world-number">02</span><div class="status" data-server-status="modded" data-state="checking"><span class="dot" aria-hidden="true"></span><span data-server-status-label>Checking server</span></div></div>
-          <div class="world-icon" aria-hidden="true">✧</div>
-          <p class="eyebrow">THE FAMILIAR UNIVERSE</p><h3>Modded.</h3>
-          <p class="world-description">Factories and cities. Magic and machinery. Space trips and sea monsters. Your existing pack, all still here.</p>
-          <ul class="world-tags" aria-label="Modded requirements"><li>Pack <span data-pack-version>1.8.1</span></li><li>Minecraft <span data-minecraft-version>1.20.1</span></li><li><span data-pack-count>140</span> mod files</li></ul>
-          <a class="button button-dark" href="#modded">Explore modded <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
-      <p class="under-note"><span aria-hidden="true">↳</span> Website 2.0 is a fresh front door—not a reset of the modded world or a new modpack version.</p>
-    </section>
-
-    <section class="section modded-section" id="modded">
-      <div class="shell">
-        <div class="section-heading"><div><p class="eyebrow">02 / THE MODDED SERVER</p><h2>A little bit<br>of <em>everything.</em></h2></div><p>The same Saint Jules pack, with room for the way you like to play. No picking through JAR files. No starting over.</p></div>
-        <div class="play-grid">
-          <article class="play-item"><span class="play-symbol" aria-hidden="true">▦</span><h3>Build something big.</h3><p>Lay out a town, connect factories, and make the machinery work for you.</p><small>Create · Mekanism · ProjectRed · Macaw's</small></article>
-          <article class="play-item"><span class="play-symbol" aria-hidden="true">↗</span><h3>Take the long way.</h3><p>Fly out, explore deep caves, or take the next project all the way to space.</p><small>Ad Astra · Immersive Aircraft · Alex's Caves</small></article>
-          <article class="play-item"><span class="play-symbol" aria-hidden="true">✧</span><h3>Expect the strange.</h3><p>Spellcraft, sea creatures, bigger mobs, and reasons to bring a friend.</p><small>Ars Nouveau · Iron's Spellbooks · Aquamirae</small></article>
-          <article class="play-item"><span class="play-symbol" aria-hidden="true">ϟ</span><h3>Turn up the stakes.</h3><p>Weather, survival systems, nuclear projects, and a well-stocked kitchen.</p><small>Weather2 · Tough As Nails · Nuclear Science · Farmer's Delight</small></article>
-        </div>
-        <div class="modded-console" id="join">
-          <div class="console-main">
-            <div class="status" data-server-status="modded" data-state="checking"><span class="dot" aria-hidden="true"></span><span data-server-status-label>Checking server</span></div>
-            <h3>Your world is right here.</h3>
-            <p>Install the matching pack, then choose <strong>Saint Jules</strong> in Multiplayer.</p>
-            <span class="code-label">MODDED SERVER ADDRESS</span>
+      <section class="servers" id="worlds" aria-label="Minecraft servers">
+        <article class="server modded" id="modded">
+          <div class="server-heading"><h2>Modded</h2><div class="status" data-server-status="modded" data-state="checking"><span class="dot" aria-hidden="true"></span><span data-server-status-label>Checking server</span></div></div>
+          <p class="description">The Saint Jules pack. Machines, magic, and more.</p>
+          <p class="version">Minecraft <span data-minecraft-version>1.20.1</span> · Pack <span data-pack-version>1.8.1</span></p>
+          <div class="connect" id="join">
+            <span class="code-label">SERVER ADDRESS</span>
             <code class="address" id="modded-address" data-server-address>voucher-wildlife.gl.joinmc.link</code>
-            <div class="actions"><button class="button button-lime" type="button" data-copy="modded">Copy address <span aria-hidden="true">↗</span></button><button class="text-button" type="button" data-refresh-status="modded">Refresh status</button></div>
+            <div class="actions"><a class="button primary" data-pack-download href="downloads/Saint-Jules-Minecraft-Latest.mrpack" download>Download pack <span data-pack-version>1.8.1</span></a><button class="button" type="button" data-copy="modded">Copy address</button></div>
             <p class="feedback" data-copy-message="modded" aria-live="polite"></p>
-            <p class="status-detail" data-server-detail="modded" aria-live="polite">Checking public reachability. Status is not a guarantee of in-game performance.</p>
           </div>
-          <aside class="download-panel">
-            <p class="eyebrow">YOUR ONE-FILE INSTALL</p><h3>Grab the pack.</h3>
-            <p>Import the .mrpack into Prism. It brings the required mods and server entry with it.</p>
-            <a class="button button-white" data-pack-download href="downloads/Saint-Jules-Minecraft-Latest.mrpack" download>Download pack <span data-pack-version>1.8.1</span> <span aria-hidden="true">↓</span></a>
-            <dl class="release-facts"><div><dt>Minecraft</dt><dd data-minecraft-version>1.20.1</dd></div><div><dt>Forge</dt><dd data-forge-version>47.4.10</dd></div><div><dt>Java runtime</dt><dd>17</dd></div><div><dt>Published</dt><dd data-pack-published>Oct 10, 2026</dd></div><div><dt>SHA-256</dt><dd data-pack-sha title="176bd393edca10e988dbcdadd79f5f240a6e81689116a0d7a8994115fee1e3d9">176bd393…</dd></div></dl>
-            <p class="release-note" data-release-note aria-live="polite">Published pack 1.8.1. Checking the release feed…</p>
-            <a class="subtle-link" href="downloads/SHA256SUMS.txt">View checksums <span aria-hidden="true">↗</span></a>
-          </aside>
-        </div>
-      </div>
-    </section>
+          <details class="connection"><summary>Connection details</summary><p class="status-detail" data-server-detail="modded" aria-live="polite">Checking the public server connection…</p><button class="text-button" type="button" data-refresh-status="modded">Refresh status</button></details>
+        </article>
 
-    <section class="section shell vanilla-section" id="vanilla">
-      <div class="vanilla-art" aria-hidden="true"><span class="sun-disc"></span><span class="pixel-tree tree-one"></span><span class="pixel-tree tree-two"></span><span class="pixel-ground"></span><span class="art-caption">A NEW SEED.<br>A CLEAN SLATE.</span></div>
-      <div class="vanilla-copy"><p class="eyebrow">01 / THE VANILLA SERVER</p><h2>The simple<br>joy of <em>starting.</em></h2><p>A separate, fresh survival world on modern Minecraft Java Edition. No Forge, no extra mods, and no changes to the modded server.</p>
-        <div class="status" data-server-status="vanilla" data-state="checking"><span class="dot" aria-hidden="true"></span><span data-server-status-label>Checking server</span></div>
-        <p class="vanilla-readiness" data-vanilla-ready>A fresh vanilla world, separate from modded. Use the address below with Minecraft Java 26.3.</p>
-        <div class="vanilla-connect"><span class="code-label">VANILLA SERVER ADDRESS</span><code class="vanilla-address" data-vanilla-address>shrimp-russ.tun.ply.gg</code><div class="actions"><button class="button button-dark" type="button" data-copy="vanilla">Copy vanilla address</button><button class="text-button" type="button" data-refresh-status="vanilla">Refresh status</button></div><p class="feedback" data-copy-message="vanilla" aria-live="polite"></p><p class="status-detail" data-server-detail="vanilla" aria-live="polite">Use Minecraft Java <span data-vanilla-version>26.3</span>. Checking public reachability…</p></div>
-      </div>
-    </section>
+        <article class="server vanilla" id="vanilla">
+          <div class="server-heading"><h2>Vanilla</h2><div class="status" data-server-status="vanilla" data-state="checking"><span class="dot" aria-hidden="true"></span><span data-server-status-label>Checking server</span></div></div>
+          <p class="description">Classic Minecraft. A separate survival world.</p>
+          <p class="version">Minecraft <span data-vanilla-version>26.3</span> · No modpack</p>
+          <div class="connect">
+            <span class="code-label">SERVER ADDRESS</span>
+            <code class="vanilla-address" data-vanilla-address>shrimp-russ.tun.ply.gg</code>
+            <div class="actions"><button class="button primary" type="button" data-copy="vanilla">Copy address</button></div>
+            <p class="feedback" data-copy-message="vanilla" aria-live="polite"></p>
+          </div>
+          <details class="connection"><summary>Connection details</summary><p class="status-detail" data-server-detail="vanilla" aria-live="polite">Checking the public server connection…</p><button class="text-button" type="button" data-refresh-status="vanilla">Refresh status</button></details>
+        </article>
+      </section>
+      <p class="access-note">Ask Jules to add your Java username before joining.</p>
 
-    <section class="section install-section" id="install"><div class="shell">
-      <div class="section-heading"><div><p class="eyebrow">LESS SETUP. MORE PLAY.</p><h2>Let's get you in.</h2></div><p>Use the instructions for your server. The modded pack and vanilla client are separate installations.</p></div>
-      <div class="install-columns">
-        <article><div class="guide-title"><span class="guide-dot purple"></span><h3>For modded</h3><span>PRISM LAUNCHER</span></div><ol class="steps">
-          <li><span>01</span><div><h4>Get Prism.</h4><p>Install <a href="https://prismlauncher.org/download/">Prism Launcher</a> for your computer, then sign in with the Microsoft account that owns Minecraft Java.</p></div></li>
-          <li><span>02</span><div><h4>Import one file.</h4><p><a data-pack-download href="downloads/Saint-Jules-Minecraft-Latest.mrpack" download>Download the Saint Jules pack</a>. In Prism, select <strong>Add Instance → Import</strong> and choose the .mrpack.</p></div></li>
-          <li><span>03</span><div><h4>Launch. Join. Settle in.</h4><p>Launch the imported instance and choose <strong>Saint Jules</strong> in Multiplayer. Keep its mod list unchanged so it matches the server.</p></div></li>
-        </ol></article>
-        <article><div class="guide-title"><span class="guide-dot green"></span><h3>For vanilla</h3><span>STANDARD MINECRAFT</span></div><ol class="steps">
-          <li><span>01</span><div><h4>Open Java Edition.</h4><p>Use the <a href="https://www.minecraft.net/en-us/download">official Minecraft Launcher</a> or a separate vanilla Prism instance. This is Java Edition, not Bedrock.</p></div></li>
-          <li><span>02</span><div><h4>Match the server version.</h4><p>Select Minecraft <strong data-vanilla-version>26.3</strong>. Do not launch the Forge modpack for this server.</p></div></li>
-          <li><span>03</span><div><h4>Add the vanilla address.</h4><p>Use <strong>Multiplayer → Add Server</strong> and paste its separate address above. Both servers use approved player lists.</p></div></li>
-        </ol></article>
-      </div>
-    </div></section>
-
-    <section class="section shell" id="help">
-      <div class="section-heading"><div><p class="eyebrow">THE USEFUL STUFF</p><h2>A little help<br>goes a long way.</h2></div><p>Start here if something doesn't quite click.</p></div>
-      <div class="help-grid">
-        <div class="faq-list">
-          <details><summary>Do I need to start my modded world over?</summary><p>No. The vanilla server is separate. The current modded world and pack stay in place; website 2.0 does not reset them.</p></details>
-          <details><summary>Why does it say I'm not whitelisted?</summary><p>Both servers use approved player lists. Ask Jules to add your exact Java username to the server you want to join. Repeatedly reinstalling the pack won't fix an access-list message.</p></details>
-          <details><summary>The pack won't launch, or memory is tight.</summary><p>Let Prism finish its downloads and use the pack's Java 17 runtime. Close applications you aren't using before launching a large modpack. Don't delete random mods or increase memory beyond what your computer has available.</p></details>
-          <details><summary>I can't connect, but the site shows a status.</summary><p>Status comes from an outside checker and can be delayed or unavailable. Check your edition, version, address, and approved-player access first. “Could not confirm” is not proof the server is down.</p></details>
-          <details><summary>I'm playing on the server-hosting Mac.</summary><p>For the quickest local route, use <code>127.0.0.1:25565</code> for modded or <code>127.0.0.1:25566</code> for vanilla. These addresses only work on that Mac; everyone else uses the public addresses above.</p></details>
-          <details><summary>Can I bring a console or Bedrock client?</summary><p>These are Minecraft Java Edition servers. Bedrock, console, and mobile cross-play are not currently offered.</p></details>
-        </div>
-        <aside class="community-note"><span class="note-star" aria-hidden="true">✳</span><p class="eyebrow">MAKE YOURSELF AT HOME</p><h3>Build together.<br>Leave room<br>for each other.</h3><p>Respect other people's builds, ask before changing shared spaces, and keep the adventure welcoming.</p><a href="https://www.saintjules.org/">Back to Saint Jules <span aria-hidden="true">↗</span></a></aside>
-      </div>
-    </section>
-
-    <section class="section shell inventory-section" id="mods">
-      <details class="inventory"><summary><span><span class="eyebrow">FOR THE CURIOUS</span><strong>The full modded inventory</strong></span><span class="inventory-count"><span data-pack-count>140</span> FILES <span aria-hidden="true">+</span></span></summary>
-        <div class="inventory-tools"><div><label for="mod-search">Find a mod</label><input id="mod-search" type="search" data-mod-search placeholder="Try ProjectRed, Create, or weather" autocomplete="off"></div><p><span data-hosted-count>133</span> hosted downloads + <span data-included-count>7</span> bundled files.<br><span data-mod-search-result aria-live="polite">All 140 mod files shown.</span></p></div>
-        <ul class="mods" data-pack-mod-list>
+      <div class="extras">
+        <details id="install">
+          <summary>How to join</summary>
+          <div class="setup-columns">
+            <div><h3>Modded</h3><ol><li>Install <a href="https://prismlauncher.org/download/">Prism Launcher</a> and sign in with your Minecraft Microsoft account.</li><li>Download the pack above. In Prism, choose <strong>Add Instance → Import</strong> and select the .mrpack file.</li><li>Launch the pack and choose <strong>Saint Jules</strong> in Multiplayer.</li></ol><p class="small">Use Java 17 and keep the included mods so your pack matches the server.</p></div>
+            <div><h3>Vanilla</h3><ol><li>Open <a href="https://www.minecraft.net/en-us/download">Minecraft Java Edition</a>.</li><li>Select version <strong data-vanilla-version>26.3</strong>.</li><li>Choose <strong>Multiplayer → Add Server</strong> and paste the vanilla address above.</li></ol><p class="small">Use a separate vanilla instance if you play through Prism.</p></div>
+          </div>
+        </details>
+        <details id="help">
+          <summary>Need help?</summary>
+          <div class="help-copy"><h3>Not whitelisted?</h3><p>Ask Jules to add your exact Java username to the server you want to join.</p><h3>Can't connect?</h3><p>Check the version and address, then try again. The status checker can be delayed or unavailable. These servers use Java Edition; console, Bedrock, and mobile players cannot join.</p><h3>Pack won't launch?</h3><p>Let Prism finish its downloads, use Java 17, and close apps you aren't using. Keep the pack's mod list unchanged.</p><h3>Playing on the server Mac?</h3><p>Use <code>127.0.0.1:25565</code> for modded or <code>127.0.0.1:25566</code> for vanilla. These local addresses only work on that Mac.</p></div>
+        </details>
+        <details id="mods" class="inventory">
+          <summary>Pack details &amp; mod list <span class="summary-note"><span data-pack-count>140</span> files</span></summary>
+          <div class="inventory-body">
+            <dl class="release-facts"><div><dt>Minecraft</dt><dd data-minecraft-version>1.20.1</dd></div><div><dt>Forge</dt><dd data-forge-version>47.4.10</dd></div><div><dt>Java</dt><dd>17</dd></div><div><dt>Published</dt><dd data-pack-published>Oct 10, 2026</dd></div><div><dt>SHA-256</dt><dd data-pack-sha title="176bd393edca10e988dbcdadd79f5f240a6e81689116a0d7a8994115fee1e3d9">176bd393…</dd></div></dl>
+            <p class="small" data-release-note aria-live="polite">Published pack 1.8.1. Checking for updates…</p><a class="small" href="downloads/SHA256SUMS.txt">View checksums</a>
+            <div class="inventory-tools"><label for="mod-search">Find a mod</label><input id="mod-search" type="search" data-mod-search placeholder="Search mods" autocomplete="off"><p class="small"><span data-hosted-count>133</span> hosted + <span data-included-count>7</span> included. <span data-mod-search-result aria-live="polite">All 140 mod files shown.</span></p></div>
+            <ul class="mods" data-pack-mod-list>
       <li data-pack-source="hosted">[1.20.1] SecurityCraft v1.10.2.1.jar</li>
       <li data-pack-source="hosted">ad_astra-forge-1.20.1-1.15.20.jar</li>
       <li data-pack-source="hosted">AdditionalEnchantedMiner-1.20.1-1201.1.136.jar</li>
@@ -285,11 +218,14 @@
       <li data-pack-source="included">tideforge-foremen-2.7.196.jar</li>
       <li data-pack-source="included">tideforge-world-tools-1.2.4.jar</li>
     </ul>
-      </details>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="shell footer-top"><a class="brand" href="https://www.saintjules.org/"><img src="assets/angel-silver.jpg" alt="" width="40" height="40"><span>SAINT JULES<small>MAKE SOMETHING GOOD.</small></span></a><a href="#worlds">Find your world <span aria-hidden="true">↑</span></a></div><div class="shell footer-bottom"><span>Two worlds. One community. · Website 2.0</span><span>Unofficial Minecraft community. Not affiliated with Mojang or Microsoft.</span></div></footer>
-  <noscript><p class="noscript-note">Downloads and setup guides work without JavaScript. Enable it for copy buttons, mod search, and live status checks.</p></noscript>
+          </div>
+        </details>
+      </div>
+    </main>
+    <footer><span>Saint Jules Minecraft</span><a href="https://www.saintjules.org/">Back to the music</a></footer>
+    <p class="legal">Unofficial Minecraft community. Not affiliated with Mojang or Microsoft.</p>
+    <noscript><p class="small">Download the pack or copy an address manually. Enable JavaScript for copy buttons and server status.</p></noscript>
+  </div>
   <script>
     const fallbackRelease={"version":"1.8.1","minecraftVersion":"1.20.1","loaderVersion":"47.4.10","packUrl":"downloads/Saint-Jules-Minecraft-Latest.mrpack","sha256":"176bd393edca10e988dbcdadd79f5f240a6e81689116a0d7a8994115fee1e3d9","publishedAt":"2026-10-10T13:06:52.954Z"};
     const serverAddress="voucher-wildlife.gl.joinmc.link";
